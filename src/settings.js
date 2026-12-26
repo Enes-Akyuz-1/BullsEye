@@ -1,4 +1,4 @@
-const VERSION='1.0.0'
+const VERSION='1.0.1'
 // Her satır 10 bölümlük bir etap. Yer çekimi oyun birimi/sn².
 const environments=[
 {"name": "Park", "sky": "#a3dce9", "ground": "#689969", "gravity": 570, "windScale": 1},
